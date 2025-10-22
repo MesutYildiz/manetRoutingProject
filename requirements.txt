@@ -1,0 +1,17 @@
+# MANET Routing Simulator Requirements
+# Python 3.7+ required
+
+# GUI Framework (usually included with Python)
+# tkinter  
+
+# Note: tkinter is typically included with Python installations
+# If tkinter is not available, install it based on your OS:
+# - Ubuntu/Debian: sudo apt-get install python3-tk
+# - macOS: tkinter comes with Python from python.org
+# - Windows: tkinter comes with Python installer
+
+# No external dependencies required!
+# This project uses only Python standard library
+
+
+
